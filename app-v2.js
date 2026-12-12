@@ -16,7 +16,7 @@ const UI = {
     languageSwitch: "EN", languageLabel: "Switch to English", heroNote: "原创视觉演绎<br>非历史原作",
     objectPrefix: "今日一物", pageLabel: "第 {page} 页", threadLabel: "本期线索",
     sentenceLabel: "今日一句", objectLabel: "今日一物", viewLabel: "今日一观",
-    viewHeading: "先停一会儿，<br>再把它看清。", questionLabel: "今日一问",
+    questionLabel: "今日一问",
     answerLabel: "写给今天的自己", answerPlaceholder: "可以只写一句。答案仅保存在你现在使用的设备里。",
     privacy: "不会上传，也没有人评判。", saved: "已经留在这台设备里。",
     cardSaved: "卡片已经下载，可以发到微信或朋友圈。", saveAnswer: "保存回答", makeCard: "生成今日卡片",
@@ -32,7 +32,7 @@ const UI = {
     languageSwitch: "中文", languageLabel: "切换到中文", heroNote: "ORIGINAL VISUAL INTERPRETATION<br>NOT A HISTORICAL ARTWORK",
     objectPrefix: "OBJECT OF THE DAY", pageLabel: "PAGE {page}", threadLabel: "TODAY'S THREAD",
     sentenceLabel: "A Sentence for Today", objectLabel: "Object of the Day", viewLabel: "A Way of Seeing",
-    viewHeading: "Pause for a moment,<br>then look again.", questionLabel: "Today's Question",
+    questionLabel: "Today's Question",
     answerLabel: "A note to yourself", answerPlaceholder: "One sentence is enough. Your answer stays only on this device.",
     privacy: "Nothing is uploaded. No one is judging.", saved: "Saved on this device.",
     cardSaved: "The card has been downloaded and is ready to share.", saveAnswer: "Save answer", makeCard: "Create today's card",
@@ -87,7 +87,6 @@ function applyInterfaceLanguage() {
   $("#language-toggle").setAttribute("aria-label", copy.languageLabel);
   $("#hero-note").innerHTML = copy.heroNote;
   $("#thread").dataset.label = copy.threadLabel;
-  $("#view-heading").innerHTML = copy.viewHeading;
   $("#archive-title").innerHTML = copy.archiveTitle;
   $("#footer-name").textContent = copy.footerName;
   $("#footer-credit").textContent = copy.footerCredit;
@@ -132,6 +131,7 @@ function render(day, pushState = true, scrollToTop = true) {
   const knowledge = $("#knowledge-source");
   knowledge.href = day.knowledgeSource.url;
   knowledge.textContent = copy.knowledgeLink.replace("{label}", day.knowledgeSource.label);
+  setText("#view-heading", content.viewHeadline);
   setText("#view-text", content.view);
   setText("#question-text", content.question);
   $("#answer").value = normalizeAnswer(localStorage.getItem(answerKey(day.date)) || "");

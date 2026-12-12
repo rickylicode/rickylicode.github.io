@@ -18,7 +18,8 @@
       "warmth",
       "memory"
     ],
-    "alt": "An eighteenth-century wax workshop by candlelight, with an unfinished anonymous face cast"
+    "alt": "An eighteenth-century wax workshop by candlelight, with an unfinished anonymous face cast",
+    "viewHeadline": "Resemblance still leaves a distance."
   },
   {
     "date": "2026-12-02",
@@ -39,7 +40,8 @@
       "colour",
       "wholeness"
     ],
-    "alt": "An original winter riverbank made of distinct dots of colour, resolving into a complete landscape from afar"
+    "alt": "An original winter riverbank made of distinct dots of colour, resolving into a complete landscape from afar",
+    "viewHeadline": "Up close, dots. From afar, light."
   },
   {
     "date": "2026-12-03",
@@ -60,7 +62,8 @@
       "judgment",
       "departure"
     ],
-    "alt": "A brass compass, an old chart, and an unfinished pencil route on a nineteenth-century navigation table"
+    "alt": "A brass compass, an old chart, and an unfinished pencil route on a nineteenth-century navigation table",
+    "viewHeadline": "The bearing is set; the route is not."
   },
   {
     "date": "2026-12-04",
@@ -81,7 +84,8 @@
       "gaze",
       "change"
     ],
-    "alt": "An original anonymous fragment of a draped stone figure in raking light"
+    "alt": "An original anonymous fragment of a draped stone figure in raking light",
+    "viewHeadline": "The fragment looks back."
   },
   {
     "date": "2026-12-05",
@@ -102,7 +106,8 @@
       "footsteps",
       "arrival"
     ],
-    "alt": "A pair of worn boots at the foot of a winter slope, with tracks disappearing into fog"
+    "alt": "A pair of worn boots at the foot of a winter slope, with tracks disappearing into fog",
+    "viewHeadline": "Footsteps reveal the direction first."
   },
   {
     "date": "2026-12-06",
@@ -123,7 +128,8 @@
       "choice",
       "keeping"
     ],
-    "alt": "An original street-photography contact sheet, a loupe, and a red grease-pencil circle on an editing table"
+    "alt": "An original street-photography contact sheet, a loupe, and a red grease-pencil circle on an editing table",
+    "viewHeadline": "The choice lives between two frames."
   },
   {
     "date": "2026-12-07",
@@ -144,7 +150,8 @@
       "land",
       "vastness"
     ],
-    "alt": "A prairie grass seed in an open palm, with a low horizon and a wide winter sky behind it"
+    "alt": "A prairie grass seed in an open palm, with a low horizon and a wide winter sky behind it",
+    "viewHeadline": "See the prairie inside one seed."
   },
   {
     "date": "2026-12-08",
@@ -165,7 +172,8 @@
       "material",
       "change"
     ],
-    "alt": "A clear fingerprint pressed into wet clay on a sculptor’s worktable"
+    "alt": "A clear fingerprint pressed into wet clay on a sculptor’s worktable",
+    "viewHeadline": "Begin with the mark of a hand."
   },
   {
     "date": "2026-12-09",
@@ -186,7 +194,8 @@
       "reading",
       "patience"
     ],
-    "alt": "A small lamp illuminating an open anonymous book while the rest of the room remains dark"
+    "alt": "A small lamp illuminating an open anonymous book while the rest of the room remains dark",
+    "viewHeadline": "Light only the page you need."
   },
   {
     "date": "2026-12-10",
@@ -207,7 +216,8 @@
       "trust",
       "arrival"
     ],
-    "alt": "A nineteenth-century folded envelope and the shadow of dried flowers in winter afternoon light"
+    "alt": "A nineteenth-century folded envelope and the shadow of dried flowers in winter afternoon light",
+    "viewHeadline": "A fold is part of the journey."
   },
   {
     "date": "2026-12-11",
@@ -228,7 +238,8 @@
       "order",
       "beginning"
     ],
-    "alt": "A conductor’s baton suspended in a nineteenth-century concert hall just before the music begins"
+    "alt": "A conductor’s baton suspended in a nineteenth-century concert hall just before the music begins",
+    "viewHeadline": "Order arrives before sound."
   },
   {
     "date": "2026-12-12",
@@ -249,6 +260,7 @@
       "repetition",
       "difference"
     ],
-    "alt": "An original woodblock with three trial prints of a winter night in different depths of ink"
+    "alt": "An original woodblock with three trial prints of a winter night in different depths of ink",
+    "viewHeadline": "Difference hides inside repetition."
   }
 ]
