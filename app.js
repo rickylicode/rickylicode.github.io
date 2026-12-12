@@ -17,6 +17,7 @@ const todayInLosAngeles = () => {
 };
 
 const answerKey = (date) => `one-page:answer:${date}`;
+const normalizeAnswer = (value = "") => [...value.trim()].slice(0, 120).join("");
 
 function setText(selector, value) { $(selector).textContent = value; }
 
@@ -45,7 +46,7 @@ function render(day, pushState = true) {
   knowledge.textContent = `${day.knowledgeSource.label} ↗`;
   setText("#view-text", day.view);
   setText("#question-text", day.question);
-  $("#answer").value = localStorage.getItem(answerKey(day.date)) || "";
+  $("#answer").value = normalizeAnswer(localStorage.getItem(answerKey(day.date)) || "");
   setText("#save-state", "不会上传，也没有人评判。");
   $("#prev-day").disabled = state.index === 0;
   $("#next-day").disabled = state.index === state.days.length - 1;
@@ -76,7 +77,9 @@ function closeArchive() { $("#archive").hidden = true; $("#today").hidden = fals
 
 function saveAnswer() {
   const day = state.days[state.index];
-  localStorage.setItem(answerKey(day.date), $("#answer").value.trim());
+  const answer = normalizeAnswer($("#answer").value);
+  $("#answer").value = answer;
+  localStorage.setItem(answerKey(day.date), answer);
   setText("#save-state", "已经留在这台设备里。");
 }
 
@@ -109,20 +112,31 @@ async function makeShareCard() {
   const canvas = $("#share-canvas"), ctx = canvas.getContext("2d");
   const image = new Image(); image.crossOrigin = "anonymous"; image.src = day.image;
   await image.decode();
-  ctx.fillStyle = "#efe9dc"; ctx.fillRect(0, 0, 1200, 1600);
+  ctx.fillStyle = "#efe9dc"; ctx.fillRect(0, 0, 1200, 1800);
   roundedImage(ctx, image, 72, 72, 1056, 704, 2);
   const gradient = ctx.createLinearGradient(0, 420, 0, 776); gradient.addColorStop(0, "rgba(8,24,30,0)"); gradient.addColorStop(1, "rgba(8,24,30,.78)");
   ctx.fillStyle = gradient; ctx.fillRect(72, 360, 1056, 416);
-  ctx.fillStyle = "#fff8e8"; ctx.font = "500 82px Songti SC, STSong, serif"; ctx.fillText(day.title, 116, 682);
-  ctx.font = "500 27px Songti SC, STSong, serif"; ctx.fillText(day.dateNote, 116, 732);
-  ctx.fillStyle = "#17313a"; ctx.font = "700 22px sans-serif"; ctx.fillText("今日一问", 86, 860);
-  ctx.font = "500 48px Songti SC, STSong, serif"; const qHeight = wrapText(ctx, day.question, 86, 930, 1020, 68, 3);
-  const answer = $("#answer").value.trim();
+  ctx.fillStyle = "#fff8e8"; ctx.font = "500 82px Songti SC, STSong, serif"; ctx.fillText(day.title, 116, 674);
+  ctx.font = "700 23px ui-monospace, monospace"; ctx.fillText(day.date.replaceAll("-", " · "), 116, 726);
+
+  ctx.fillStyle = "#b85d3d"; ctx.font = "700 22px sans-serif"; ctx.fillText("今日一句", 86, 850);
+  ctx.fillStyle = "#17313a"; ctx.font = "500 42px Songti SC, STSong, serif";
+  const quoteHeight = wrapText(ctx, `“${day.quote}”`, 86, 908, 1020, 60, 3);
+  const sourceY = 918 + quoteHeight;
+  ctx.fillStyle = "rgba(23,49,58,.62)"; ctx.font = "400 24px Songti SC, STSong, serif"; ctx.fillText(`—— ${day.quoteSource}`, 86, sourceY);
+
+  const questionLabelY = sourceY + 76;
+  ctx.fillStyle = "#b85d3d"; ctx.font = "700 22px sans-serif"; ctx.fillText("今日一问", 86, questionLabelY);
+  ctx.fillStyle = "#17313a"; ctx.font = "500 42px Songti SC, STSong, serif";
+  const qHeight = wrapText(ctx, day.question, 86, questionLabelY + 58, 1020, 58, 3);
+  const answer = normalizeAnswer($("#answer").value);
   if (answer) {
-    ctx.strokeStyle = "rgba(23,49,58,.22)"; ctx.beginPath(); ctx.moveTo(86, 976 + qHeight); ctx.lineTo(1114, 976 + qHeight); ctx.stroke();
-    ctx.font = "400 34px Songti SC, STSong, serif"; ctx.fillStyle = "rgba(23,49,58,.82)"; wrapText(ctx, answer, 86, 1040 + qHeight, 1020, 52, 5);
+    const dividerY = questionLabelY + 78 + qHeight;
+    ctx.strokeStyle = "rgba(23,49,58,.2)"; ctx.beginPath(); ctx.moveTo(86, dividerY); ctx.lineTo(1114, dividerY); ctx.stroke();
+    ctx.fillStyle = "#b85d3d"; ctx.font = "700 20px sans-serif"; ctx.fillText("我的回答", 86, dividerY + 48);
+    ctx.font = "400 30px Songti SC, STSong, serif"; ctx.fillStyle = "rgba(23,49,58,.82)"; wrapText(ctx, answer, 86, dividerY + 98, 1020, 44, 5);
   }
-  ctx.font = "700 22px sans-serif"; ctx.fillStyle = "#b85d3d"; ctx.fillText("一页 · www.rickyli.com", 86, 1520);
+  ctx.font = "700 22px sans-serif"; ctx.fillStyle = "#b85d3d"; ctx.fillText("一页 · www.rickyli.com", 86, 1760);
   const blob = await new Promise((resolve) => canvas.toBlob(resolve, "image/png"));
   const file = new File([blob], `一页-${day.date}.png`, { type: "image/png" });
   if (navigator.canShare?.({ files: [file] })) {
