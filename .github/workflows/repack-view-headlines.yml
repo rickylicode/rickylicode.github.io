@@ -1,0 +1,48 @@
+name: Repack future view headlines
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  repack:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Update future encrypted pages
+        env:
+          PUBLISH_KEY: ${{ secrets.PUBLISH_KEY }}
+          FUTURE_VIEW_PATCH_B64: ${{ secrets.FUTURE_VIEW_PATCH_B64 }}
+        run: |
+          set -euo pipefail
+          payload="$(mktemp)"
+          printf '%s' "$FUTURE_VIEW_PATCH_B64" | base64 --decode > "$payload"
+          for date in 2026-12-13 2026-12-14 2026-12-15; do
+            bundle="releases/locked/$date.tar.gz.enc"
+            work="$(mktemp -d)"
+            openssl enc -d -aes-256-cbc -pbkdf2 -pass env:PUBLISH_KEY -in "$bundle" | tar -xzf - -C "$work"
+            node - "$payload" "$work" "$date" <<'NODE'
+          const fs = require("fs");
+          const [payloadFile, work, date] = process.argv.slice(2);
+          const payload = JSON.parse(fs.readFileSync(payloadFile, "utf8"));
+          const zh = payload.zh.find((day) => day.date === date);
+          const en = payload.en.find((day) => day.date === date);
+          if (!zh || !en || !zh.viewHeadline || !en.viewHeadline) throw new Error(`Missing content for ${date}`);
+          const directory = `${work}/releases/released`;
+          fs.mkdirSync(directory, { recursive: true });
+          fs.writeFileSync(`${directory}/${date}.json`, `${JSON.stringify(zh, null, 2)}\n`);
+          fs.writeFileSync(`${directory}/${date}.en.json`, `${JSON.stringify(en, null, 2)}\n`);
+          NODE
+            tar -czf - -C "$work" assets releases | openssl enc -aes-256-cbc -salt -pbkdf2 -pass env:PUBLISH_KEY -out "$bundle"
+            rm -rf "$work"
+          done
+          rm -f "$payload"
+      - name: Save encrypted pages
+        run: |
+          git config user.name "one-page-calendar"
+          git config user.email "qili1789@gmail.com"
+          git add releases/locked
+          git commit -m "Refresh future view headlines"
+          git push
