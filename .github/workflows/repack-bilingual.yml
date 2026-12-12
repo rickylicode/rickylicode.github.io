@@ -1,0 +1,47 @@
+name: Repack bilingual future releases
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  repack:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Add English pages without exposing future content
+        env:
+          PUBLISH_KEY: ${{ secrets.PUBLISH_KEY }}
+          FUTURE_ENGLISH_B64: ${{ secrets.FUTURE_ENGLISH_B64 }}
+        run: |
+          set -euo pipefail
+          work_dir="$(mktemp -d)"
+          trap 'rm -rf "$work_dir"' EXIT
+          printf '%s' "$FUTURE_ENGLISH_B64" | base64 --decode > "$work_dir/english.json"
+          for bundle in releases/locked/2026-12-{13,14,15}.tar.gz.enc; do
+            release_date="$(basename "$bundle" .tar.gz.enc)"
+            package_dir="$work_dir/$release_date"
+            mkdir -p "$package_dir"
+            openssl enc -d -aes-256-cbc -pbkdf2 -pass env:PUBLISH_KEY -in "$bundle" | tar -xzf - -C "$package_dir"
+            DATE="$release_date" ENGLISH_FILE="$work_dir/english.json" PACKAGE_DIR="$package_dir" node <<'NODE'
+          const fs = require('fs');
+          const path = require('path');
+          const days = JSON.parse(fs.readFileSync(process.env.ENGLISH_FILE, 'utf8'));
+          const day = days.find((item) => item.date === process.env.DATE);
+          if (!day) throw new Error(`Missing English page for ${process.env.DATE}`);
+          const output = path.join(process.env.PACKAGE_DIR, 'releases', 'released', `${process.env.DATE}.en.json`);
+          fs.mkdirSync(path.dirname(output), { recursive: true });
+          fs.writeFileSync(output, `${JSON.stringify(day, null, 2)}\n`);
+          NODE
+            tar -C "$package_dir" -czf - . | openssl enc -aes-256-cbc -salt -pbkdf2 -pass env:PUBLISH_KEY -out "$bundle.next"
+            mv "$bundle.next" "$bundle"
+          done
+      - name: Save repacked releases
+        run: |
+          git config user.name "one-page-calendar"
+          git config user.email "qili1789@gmail.com"
+          git add releases/locked
+          git commit -m "Add English future release pages"
+          git push
