@@ -219,12 +219,12 @@ function measureShareCardContent(ctx, content, answer) {
     return wrappedLines(ctx, value, maxWidth).length;
   };
   const fonts = {
-    object: `600 ${state.language === "en" ? 30 : 34}px Songti SC, STSong, Georgia, serif`,
-    headline: `500 ${state.language === "en" ? 25 : 28}px Songti SC, STSong, Georgia, serif`,
-    body: `400 ${state.language === "en" ? 23 : 25}px Songti SC, STSong, Georgia, serif`,
-    quote: `500 ${state.language === "en" ? 30 : 34}px Songti SC, STSong, Georgia, serif`,
-    question: `500 ${state.language === "en" ? 30 : 34}px Songti SC, STSong, Georgia, serif`,
-    answer: `400 ${state.language === "en" ? 24 : 26}px Songti SC, STSong, Georgia, serif`,
+    object: `600 ${state.language === "en" ? 42 : 46}px Songti SC, STSong, Georgia, serif`,
+    headline: `500 ${state.language === "en" ? 34 : 38}px Songti SC, STSong, Georgia, serif`,
+    body: `400 ${state.language === "en" ? 36 : 40}px Songti SC, STSong, Georgia, serif`,
+    quote: `500 ${state.language === "en" ? 42 : 46}px Songti SC, STSong, Georgia, serif`,
+    question: `500 ${state.language === "en" ? 42 : 46}px Songti SC, STSong, Georgia, serif`,
+    answer: `400 ${state.language === "en" ? 34 : 36}px Songti SC, STSong, Georgia, serif`,
   };
   const lines = {
     object: lineCount(content.objectName, fonts.object),
@@ -234,11 +234,11 @@ function measureShareCardContent(ctx, content, answer) {
     question: lineCount(content.question, fonts.question),
     answer: answer ? lineCount(answer, fonts.answer) : 0,
   };
-  const height = 42 + lines.object * 40 + 6 + lines.headline * 36 + 16
-    + lines.body.reduce((sum, count) => sum + count * 34, 0) + 14
-    + 30 + 42 + lines.quote * 42 + 32
-    + 28 + 42 + lines.question * 42
-    + (answer ? 28 + 40 + lines.answer * 36 : 0);
+  const height = 44 + lines.object * 54 + 8 + lines.headline * 50 + 18
+    + lines.body.reduce((sum, count) => sum + count * 52, 0) + 16
+    + 34 + 44 + lines.quote * 58 + 42
+    + 30 + 44 + lines.question * 58
+    + (answer ? 96 + lines.answer * 50 : 0);
   return { fonts, lines, height };
 }
 
@@ -248,7 +248,7 @@ async function makeShareCard() {
   const content = localizedDay(day);
   const copy = text();
   const cardWidth = 1200;
-  const cardHeight = 1800;
+  const cardHeight = 2133;
   const canvas = $("#share-canvas");
   canvas.width = cardWidth;
   canvas.height = cardHeight;
@@ -256,13 +256,13 @@ async function makeShareCard() {
   const image = new Image(); image.crossOrigin = "anonymous"; image.src = day.image;
   await image.decode();
   await document.fonts.ready;
-  const footerBaseline = 1696;
+  const footerBaseline = 2070;
   const answerBottom = footerBaseline - 76;
   const answer = normalizeAnswer($("#answer").value);
   const cardContent = measureShareCardContent(ctx, content, answer);
   const imageTop = 72;
   const contentGap = 46;
-  const imageHeight = Math.max(380, Math.min(state.language === "en" ? 670 : 700, answerBottom - imageTop - contentGap - cardContent.height));
+  const imageHeight = Math.max(180, Math.min(state.language === "en" ? 610 : 640, answerBottom - imageTop - contentGap - cardContent.height));
   const imageBottom = imageTop + imageHeight;
   ctx.fillStyle = "#efe9dc"; ctx.fillRect(0, 0, cardWidth, cardHeight);
   roundedImage(ctx, image, 72, imageTop, 1056, imageHeight, 2);
@@ -273,36 +273,36 @@ async function makeShareCard() {
   ctx.font = "700 22px ui-monospace, monospace"; ctx.fillText(formatCardDate(day.date), 116, imageBottom - 40);
 
   let y = imageBottom + contentGap;
-  ctx.fillStyle = "#b85d3d"; ctx.font = "700 20px sans-serif"; ctx.fillText(copy.objectLabel, 86, y); y += 42;
+  ctx.fillStyle = "#b85d3d"; ctx.font = "700 22px sans-serif"; ctx.fillText(copy.objectLabel, 86, y); y += 44;
   ctx.fillStyle = "#17313a"; ctx.font = cardContent.fonts.object;
-  y += wrapText(ctx, content.objectName, 86, y, 1028, 40, Infinity);
-  y += 6;
+  y += wrapText(ctx, content.objectName, 86, y, 1028, 54, Infinity);
+  y += 8;
   ctx.fillStyle = "rgba(23,49,58,.72)"; ctx.font = cardContent.fonts.headline;
-  y += wrapText(ctx, content.headline, 86, y, 1028, 36, Infinity);
-  y += 16;
+  y += wrapText(ctx, content.headline, 86, y, 1028, 50, Infinity);
+  y += 18;
   ctx.fillStyle = "rgba(23,49,58,.88)"; ctx.font = cardContent.fonts.body;
   content.body.forEach((paragraph, index) => {
-    y += wrapText(ctx, paragraph, 86, y, 1028, 34, Infinity);
-    if (index < content.body.length - 1) y += 14;
+    y += wrapText(ctx, paragraph, 86, y, 1028, 52, Infinity);
+    if (index < content.body.length - 1) y += 16;
   });
 
-  y += 30;
-  ctx.fillStyle = "#b85d3d"; ctx.font = "700 20px sans-serif"; ctx.fillText(copy.cardSentence, 86, y); y += 42;
+  y += 34;
+  ctx.fillStyle = "#b85d3d"; ctx.font = "700 22px sans-serif"; ctx.fillText(copy.cardSentence, 86, y); y += 44;
   ctx.fillStyle = "#17313a"; ctx.font = cardContent.fonts.quote;
-  y += wrapText(ctx, `“${content.quote}”`, 86, y, 1028, 42, Infinity);
-  y += 4;
-  ctx.fillStyle = "rgba(23,49,58,.62)"; ctx.font = "400 21px Songti SC, STSong, Georgia, serif"; ctx.fillText(`— ${content.quoteSource}`, 86, y); y += 32;
+  y += wrapText(ctx, `“${content.quote}”`, 86, y, 1028, 58, Infinity);
+  y += 6;
+  ctx.fillStyle = "rgba(23,49,58,.62)"; ctx.font = "400 25px Songti SC, STSong, Georgia, serif"; ctx.fillText(`— ${content.quoteSource}`, 86, y); y += 36;
 
-  y += 28;
-  ctx.fillStyle = "#b85d3d"; ctx.font = "700 20px sans-serif"; ctx.fillText(copy.cardQuestion, 86, y); y += 42;
+  y += 30;
+  ctx.fillStyle = "#b85d3d"; ctx.font = "700 22px sans-serif"; ctx.fillText(copy.cardQuestion, 86, y); y += 44;
   ctx.fillStyle = "#17313a"; ctx.font = cardContent.fonts.question;
-  y += wrapText(ctx, content.question, 86, y, 1028, 42, Infinity);
+  y += wrapText(ctx, content.question, 86, y, 1028, 58, Infinity);
   if (answer) {
-    const dividerY = y + 10;
+    const dividerY = y + 12;
     ctx.strokeStyle = "rgba(23,49,58,.2)"; ctx.beginPath(); ctx.moveTo(86, dividerY); ctx.lineTo(1114, dividerY); ctx.stroke();
-    y = dividerY + 40;
-    ctx.fillStyle = "#b85d3d"; ctx.font = "700 19px sans-serif"; ctx.fillText(copy.cardAnswer, 86, y); y += 40;
-    ctx.font = cardContent.fonts.answer; ctx.fillStyle = "rgba(23,49,58,.82)"; y += wrapText(ctx, answer, 86, y, 1028, 36, Infinity);
+    y = dividerY + 42;
+    ctx.fillStyle = "#b85d3d"; ctx.font = "700 21px sans-serif"; ctx.fillText(copy.cardAnswer, 86, y); y += 42;
+    ctx.font = cardContent.fonts.answer; ctx.fillStyle = "rgba(23,49,58,.82)"; y += wrapText(ctx, answer, 86, y, 1028, 50, Infinity);
   }
   ctx.font = "700 22px sans-serif"; ctx.fillStyle = "#b85d3d"; ctx.fillText(copy.cardBrand, 86, footerBaseline);
   const blob = await new Promise((resolve) => canvas.toBlob(resolve, "image/png"));
