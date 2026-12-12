@@ -1,0 +1,46 @@
+name: Release today's page
+
+on:
+  schedule:
+    - cron: "12 8 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: daily-release
+  cancel-in-progress: false
+
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Unlock pages whose date has arrived
+        env:
+          PUBLISH_KEY: ${{ secrets.PUBLISH_KEY }}
+          TZ: America/Los_Angeles
+        run: |
+          set -euo pipefail
+          cutoff="$(date +%F)"
+          mkdir -p releases/released
+          for bundle in releases/locked/*.tar.gz.enc; do
+            [ -e "$bundle" ] || continue
+            release_date="$(basename "$bundle" .tar.gz.enc)"
+            if [[ "$release_date" > "$cutoff" ]] || [ -f "releases/released/$release_date.json" ]; then
+              continue
+            fi
+            openssl enc -d -aes-256-cbc -pbkdf2 -pass env:PUBLISH_KEY -in "$bundle" | tar -xzf -
+          done
+          node scripts/build-public-data.mjs
+      - name: Save newly released page
+        run: |
+          if git diff --quiet && [ -z "$(git status --porcelain)" ]; then
+            exit 0
+          fi
+          git config user.name "one-page-calendar"
+          git config user.email "qili1789@gmail.com"
+          git add data/days.json assets releases/released
+          git commit -m "Release page for $(TZ=America/Los_Angeles date +%F)"
+          git push

@@ -1,0 +1,104 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#efe9dc">
+    <meta name="description" content="每天用一物、一句、一观和一问，留住今天。">
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="一页">
+    <meta property="og:title" content="一页 · 世界审美日历">
+    <meta property="og:description" content="每天用一物、一句、一观和一问，留住今天。">
+    <meta property="og:url" content="https://www.rickyli.com/">
+    <meta property="og:image" content="https://www.rickyli.com/og.jpg">
+    <meta name="twitter:card" content="summary_large_image">
+    <title>一页 · 世界审美日历</title>
+    <link rel="canonical" href="https://www.rickyli.com/">
+    <link rel="stylesheet" href="styles.css">
+  </head>
+  <body>
+    <div class="loading" id="loading" aria-live="polite">正在展开今日一页…</div>
+    <main id="app" hidden>
+      <nav class="nav" aria-label="主要导航">
+        <a class="brand" href="./" aria-label="一页首页">一页</a>
+        <div class="nav-links">
+          <a href="#object">一物</a><a href="#sentence">一句</a><a href="#view">一观</a><a href="#question">一问</a>
+        </div>
+        <button class="plain-button archive-open" type="button">往日</button>
+      </nav>
+
+      <article id="today">
+        <header class="hero">
+          <img id="hero-image" alt="" fetchpriority="high">
+          <div class="hero-shade"></div>
+          <div class="hero-date" aria-hidden="true"><span id="hero-month"></span><strong id="hero-day"></strong><small id="hero-year"></small></div>
+          <div class="hero-title"><small id="hero-object"></small><h1 id="hero-title"></h1></div>
+          <div class="hero-note">原创视觉演绎<br>非历史原作</div>
+        </header>
+
+        <div class="date-note"><a id="date-note" target="_blank" rel="noreferrer"></a></div>
+        <div class="thread" id="thread" aria-label="本期线索"></div>
+
+        <section class="quote" id="sentence">
+          <p class="eyebrow">今日一句 <i>/ SENTENCE</i></p>
+          <blockquote id="quote-text"></blockquote>
+          <p class="quote-source" id="quote-source"></p>
+        </section>
+
+        <section class="object" id="object">
+          <div class="section-heading">
+            <p class="eyebrow">今日一物 <i>/ OBJECT</i></p>
+            <h2 id="object-headline"></h2>
+          </div>
+          <div class="object-copy">
+            <div id="object-body"></div>
+            <a class="source-link" id="knowledge-source" target="_blank" rel="noreferrer">查看知识来源 ↗</a>
+          </div>
+        </section>
+
+        <section class="view" id="view">
+          <div class="view-index"><span>今日一观</span><b>01</b></div>
+          <div class="view-copy"><small>A WAY OF SEEING</small><h2>先停一会儿，<br>再把它看清。</h2><p id="view-text"></p></div>
+        </section>
+
+        <section class="question" id="question">
+          <p class="eyebrow">今日一问 <i>/ QUESTION</i></p>
+          <p class="question-lead">把目光从画中收回来</p>
+          <h2 id="question-text"></h2>
+          <div class="answer-box">
+            <label for="answer">写给今天的自己</label>
+            <textarea id="answer" rows="4" maxlength="240" placeholder="可以只写一句。答案仅保存在你现在使用的设备里。"></textarea>
+            <div class="answer-actions">
+              <span id="save-state">不会上传，也没有人评判。</span>
+              <button type="button" id="save-answer">保存回答</button>
+              <button type="button" id="make-card">生成分享卡片</button>
+            </div>
+          </div>
+        </section>
+
+        <section class="day-nav" aria-label="日期导航">
+          <button type="button" id="prev-day">← 前一页</button>
+          <button type="button" class="archive-open">打开往日</button>
+          <button type="button" id="next-day">后一页 →</button>
+        </section>
+      </article>
+
+      <section class="archive" id="archive" aria-labelledby="archive-title" hidden>
+        <div class="archive-head">
+          <div><p class="eyebrow">往日 <i>/ ARCHIVE</i></p><h2 id="archive-title">每一天，<br>都会留下来。</h2></div>
+          <button class="plain-button archive-close" type="button">关闭 ×</button>
+        </div>
+        <div class="archive-grid" id="archive-grid"></div>
+      </section>
+
+      <footer>
+        <span>一页 · 世界审美日历</span>
+        <span>图片原创生成 · 文字原创整理</span>
+        <span><button id="share-link" class="footer-button" type="button">分享这一页</button><a href="mailto:qili1789@gmail.com">写信</a></span>
+      </footer>
+    </main>
+
+    <canvas id="share-canvas" width="1200" height="1600" hidden></canvas>
+    <script src="app.js" defer></script>
+  </body>
+</html>
