@@ -201,11 +201,18 @@ async function makeShareCard() {
   const day = state.days[state.index];
   const content = localizedDay(day);
   const copy = text();
-  const canvas = $("#share-canvas"), ctx = canvas.getContext("2d");
+  const cardWidth = 1200;
+  const cardHeight = 1800;
+  const canvas = $("#share-canvas");
+  canvas.width = cardWidth;
+  canvas.height = cardHeight;
+  const ctx = canvas.getContext("2d");
   const image = new Image(); image.crossOrigin = "anonymous"; image.src = day.image;
   await image.decode();
   await document.fonts.ready;
-  ctx.fillStyle = "#efe9dc"; ctx.fillRect(0, 0, 1200, 1800);
+  const footerBaseline = 1696;
+  const answerBottom = footerBaseline - 76;
+  ctx.fillStyle = "#efe9dc"; ctx.fillRect(0, 0, cardWidth, cardHeight);
   roundedImage(ctx, image, 72, 72, 1056, 704, 2);
   const gradient = ctx.createLinearGradient(0, 420, 0, 776); gradient.addColorStop(0, "rgba(8,24,30,0)"); gradient.addColorStop(1, "rgba(8,24,30,.78)");
   ctx.fillStyle = gradient; ctx.fillRect(72, 360, 1056, 416);
@@ -227,9 +234,11 @@ async function makeShareCard() {
     const dividerY = questionLabelY + 78 + qHeight;
     ctx.strokeStyle = "rgba(23,49,58,.2)"; ctx.beginPath(); ctx.moveTo(86, dividerY); ctx.lineTo(1114, dividerY); ctx.stroke();
     ctx.fillStyle = "#b85d3d"; ctx.font = "700 20px sans-serif"; ctx.fillText(copy.cardAnswer, 86, dividerY + 48);
-    ctx.font = "400 30px Songti SC, STSong, Georgia, serif"; ctx.fillStyle = "rgba(23,49,58,.82)"; wrapText(ctx, answer, 86, dividerY + 98, 1020, 44, 5);
+    const answerY = dividerY + 98;
+    const answerLines = Math.max(1, Math.min(5, Math.floor((answerBottom - answerY) / 44) + 1));
+    ctx.font = "400 30px Songti SC, STSong, Georgia, serif"; ctx.fillStyle = "rgba(23,49,58,.82)"; wrapText(ctx, answer, 86, answerY, 1020, 44, answerLines);
   }
-  ctx.font = "700 22px sans-serif"; ctx.fillStyle = "#b85d3d"; ctx.fillText(copy.cardBrand, 86, 1760);
+  ctx.font = "700 22px sans-serif"; ctx.fillStyle = "#b85d3d"; ctx.fillText(copy.cardBrand, 86, footerBaseline);
   const blob = await new Promise((resolve) => canvas.toBlob(resolve, "image/png"));
   const filename = state.language === "en" ? `One-Page-${day.date}.png` : `一页-${day.date}.png`;
   const file = new File([blob], filename, { type: "image/png" });
