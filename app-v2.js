@@ -120,9 +120,16 @@ function render(day, pushState = true, scrollToTop = true) {
   setText("#hero-object", `${copy.objectPrefix} · ${content.objectName}`);
   setText("#hero-title", content.title);
   const dateNote = $("#date-note");
-  dateNote.textContent = content.dateNote;
-  dateNote.href = day.dateSource.url;
-  dateNote.setAttribute("aria-label", `${content.dateNote} — ${day.dateSource.label}`);
+  const hasDateNote = Boolean(content.dateNote && day.dateSource?.url);
+  dateNote.parentElement.hidden = !hasDateNote;
+  dateNote.textContent = hasDateNote ? content.dateNote : "";
+  if (hasDateNote) {
+    dateNote.href = day.dateSource.url;
+    dateNote.setAttribute("aria-label", `${content.dateNote} — ${day.dateSource.label}`);
+  } else {
+    dateNote.removeAttribute("href");
+    dateNote.removeAttribute("aria-label");
+  }
   $("#thread").replaceChildren(...content.threads.map((word) => Object.assign(document.createElement("span"), { textContent: word })));
   setText("#quote-text", `“${content.quote}”`);
   setText("#quote-source", `—— ${content.quoteSource}`);
