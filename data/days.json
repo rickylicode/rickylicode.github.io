@@ -370,5 +370,36 @@
     ],
     "image": "assets/2026-12-12-woodblock.jpg",
     "alt": "一块原创木版与三张墨色深浅不同的冬夜试印"
+  },
+  {
+    "date": "2026-12-13",
+    "title": "把路写进小本子",
+    "dateNote": "1797 年冬 · Heinrich Heine 出生于杜塞尔多夫",
+    "dateSource": {
+      "label": "Humboldt University collection",
+      "url": "https://www.sammlungen.hu-berlin.de/objekte/-/16077/"
+    },
+    "objectName": "一本旅行手账",
+    "headline": "不为抵达，也值得走一段。",
+    "body": [
+      "手账不需要把旅途解释完整。车站名、一阵忽来的雨、临时画下的山线，都能成为记忆重新找到道路的坐标；重要的不是写得周全，而是当时确实看见过。",
+      "Heine 在一八二四年秋天徒步穿过哈尔茨山区，后来把自然、矿井、旅伴和讽刺的观察写进《哈尔茨山游记》。道路在他笔下既通往风景，也通往观看世界的方法。"
+    ],
+    "knowledgeSource": {
+      "label": "Düsseldorf Heinrich-Heine-Institut",
+      "url": "https://www.duesseldorf.de/medienportal/pressemitteilung?cHash=f477e761861922f48c23806b1c996b4f&tx_pld_frontpage%5Baction%5D=detail&tx_pld_frontpage%5Bcontroller%5D=FrontendNews&tx_pld_frontpage%5Bnews%5D=59533"
+    },
+    "quote": "行到水穷处，坐看云起时。",
+    "quoteSource": "王维《终南别业》",
+    "viewHeadline": "雨痕比文字更像旅途。",
+    "view": "看页面上被雨晕开的墨迹与夹入的叶片形状；不必读到文字，也能辨认走过的痕迹。",
+    "question": "如果不为抵达，你想去哪里走一段？",
+    "threads": [
+      "道路",
+      "手账",
+      "偶然"
+    ],
+    "image": "assets/2026-12-13-travel-notebook.jpg",
+    "alt": "十九世纪旅行手账、被雨晕开的墨迹、压平的叶片与远处山路"
   }
 ]
