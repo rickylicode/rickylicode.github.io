@@ -1,0 +1,31 @@
+{
+  "date": "2026-12-14",
+  "title": "今晚把天空看宽",
+  "dateNote": "2026 年 12 月 13 日夜—14 日清晨 · 双子座流星雨达到峰值",
+  "dateSource": {
+    "label": "NASA",
+    "url": "https://science.nasa.gov/solar-system/skywatching/skywatching-tips/whats-up-december-2026-skywatching-tips-from-nasa/"
+  },
+  "objectName": "一张折叠星图",
+  "headline": "星图给方向，夜空给尺度。",
+  "body": [
+    "星图不是为了把天空变成一场考试。它只标出几个方向，让眼睛在黑暗里多停留一会儿；当纸上的细线不再重要，头顶真正的夜空反而慢慢变得宽阔。",
+    "双子座流星雨并非来自典型彗星，而与小行星三二〇〇号法厄同有关；二〇二六年活跃期约为十二月四日至十七日。观看无需望远镜，只要远离强光并给眼睛时间。"
+  ],
+  "knowledgeSource": {
+    "label": "NASA · Geminids",
+    "url": "https://science.nasa.gov/solar-system/meteors-meteorites/geminids/"
+  },
+  "quote": "醉后不知天在水，满船清梦压星河。",
+  "quoteSource": "唐温如《题龙阳县青草湖》",
+  "viewHeadline": "别只看流星，也看整片夜空。",
+  "view": "不要只盯着辐射点；把视线交给更大的天空，偶然出现的亮线才像真正的相遇。",
+  "question": "你有多久没有什么都不做，只抬头看一会儿？",
+  "threads": [
+    "星图",
+    "仰望",
+    "尺度"
+  ],
+  "image": "assets/2026-12-14-star-chart.jpg",
+  "alt": "折叠星图上方的辽阔冬夜与数道稀疏自然的流星"
+}
