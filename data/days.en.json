@@ -306,5 +306,27 @@
       "scale"
     ],
     "alt": "A wide winter night with a few natural meteors above a folded star chart"
+  },
+  {
+    "date": "2026-12-15",
+    "title": "The Height of a Single Rivet",
+    "dateNote": "December 15, 1832 · Engineer Gustave Eiffel was born",
+    "objectName": "An iron rivet",
+    "headline": "Great height is held by small connections.",
+    "body": [
+      "Monumental buildings are remembered by their complete outlines, yet their connections are carried by countless unnoticed details. A rivet has no monumental pose. It simply holds its place between two pieces of iron so that weight can continue travelling outward.",
+      "The Eiffel Tower uses about 2.5 million rivets. Hot riveting required four workers to heat, hold, shape, and hammer each one tight. As a rivet cooled and contracted, it formed a firm connection. The tower’s apparent lightness rests on repeated accuracy."
+    ],
+    "quote": "Without accumulating small steps, one cannot reach a thousand miles; without gathering small streams, no river or sea is formed.",
+    "quoteSource": "Xunzi, “Encouraging Learning” · One Page translation",
+    "viewHeadline": "See the structure through one rivet.",
+    "view": "Move your gaze from the rivet to the crossing iron beams and see how one small connection participates in making enormous weight and open space.",
+    "question": "What small thing you are doing now might support something much larger in the future?",
+    "threads": [
+      "connection",
+      "accuracy",
+      "height"
+    ],
+    "alt": "A close iron rivet joining part of a truss, with a large expanse of sky between the beams"
   }
 ]

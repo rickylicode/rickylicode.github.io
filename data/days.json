@@ -432,5 +432,36 @@
     ],
     "image": "assets/2026-12-14-star-chart.jpg",
     "alt": "折叠星图上方的辽阔冬夜与数道稀疏自然的流星"
+  },
+  {
+    "date": "2026-12-15",
+    "title": "一枚铆钉的高度",
+    "dateNote": "1832 年 12 月 15 日 · 工程师 Gustave Eiffel 出生",
+    "dateSource": {
+      "label": "Eiffel Tower official biography",
+      "url": "https://www.toureiffel.paris/themes/custom/tour_eiffel/assets/Fiches/EN/en_01_qui-etes-vous.pdf"
+    },
+    "objectName": "一枚铁铆钉",
+    "headline": "巨大的高度，由小小的连接托住。",
+    "body": [
+      "宏伟建筑常以完整轮廓被记住，真正承担连接的却是无数不起眼的细部。一枚铆钉没有纪念碑的姿态，只在两块铁之间守住位置，让重量能够继续向远处传递。",
+      "埃菲尔铁塔使用约二百五十万枚铆钉。热铆时需要四人配合：加热、固定、塑出钉头，再以大锤铆紧；铆钉冷却收缩，便形成牢固连接。轻盈的高塔，来自重复的准确。"
+    ],
+    "knowledgeSource": {
+      "label": "Eiffel Tower official site · Construction",
+      "url": "https://www.toureiffel.paris/en/the-monument/history"
+    },
+    "quote": "不积跬步，无以至千里；不积小流，无以成江海。",
+    "quoteSource": "《荀子·劝学》",
+    "viewHeadline": "从一枚铆钉，看见整座结构。",
+    "view": "把视线从铆钉移向交错铁梁，看一个小连接怎样参与形成巨大的重量与空隙。",
+    "question": "你正在做的哪件小事，可能支撑起未来很大的东西？",
+    "threads": [
+      "连接",
+      "准确",
+      "高度"
+    ],
+    "image": "assets/2026-12-15-rivet.jpg",
+    "alt": "近景铁铆钉连接局部桁架，铁梁之间露出大面积天空"
   }
 ]
