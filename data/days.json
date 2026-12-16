@@ -463,5 +463,36 @@
     ],
     "image": "assets/2026-12-15-rivet.jpg",
     "alt": "近景铁铆钉连接局部桁架，铁梁之间露出大面积天空"
+  },
+  {
+    "date": "2026-12-16",
+    "title": "小桌面上的大世界",
+    "dateNote": "1775 年 12 月 16 日 · Jane Austen 出生",
+    "dateSource": {
+      "label": "Jane Austen",
+      "url": "https://janeaustens.house/online-exhibition/six-winters-online/six-winters-scene-1/"
+    },
+    "objectName": "一张十二边形写字桌",
+    "headline": "小桌面上的大世界。",
+    "body": [
+      "Jane Austen 曾在这样一张小胡桃木桌上写作。桌面不宽，刚够纸张、笔与墨水；它没有宏大书房的气势，却让日常谈话、误解和克制获得了可以被反复推敲的位置。",
+      "桌面由十二块拼接木皮构成，安装在单柱底座上，便于靠窗或挪到房间一角。它提醒人：作品的尺度不由桌子决定，有限的边界有时反而使注意力更集中。"
+    ],
+    "knowledgeSource": {
+      "label": "Jane Austen’s House｜Jane Austen’s Writing Table",
+      "url": "https://janeaustens.house/object/jane-austens-writing-table/"
+    },
+    "quote": "I must keep to my own style and go on in my own way.",
+    "quoteSource": "Jane Austen 致 James Stanier Clarke 书信，本站直译 · （我必须守住自己的笔调，按自己的方式继续写。）",
+    "viewHeadline": "小桌面上的大世界。",
+    "view": "看桌面的边界怎样收拢杂物，只把一页尚未写完的纸留在光里。",
+    "question": "什么小小的空间，最能让你成为自己？",
+    "threads": [
+      "边界",
+      "专注",
+      "写作"
+    ],
+    "image": "assets/2026-12-16-writing-table.jpg",
+    "alt": "摄政时期室内素描与木纹拼贴，一张十二边形小桌、蘸水笔和窗光"
   }
 ]
