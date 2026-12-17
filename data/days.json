@@ -494,5 +494,36 @@
     ],
     "image": "assets/2026-12-16-writing-table.jpg",
     "alt": "摄政时期室内素描与木纹拼贴，一张十二边形小桌、蘸水笔和窗光"
+  },
+  {
+    "date": "2026-12-17",
+    "title": "先学会保持平衡",
+    "dateNote": "1903 年 12 月 17 日 · Wright Flyer 完成首次持续、受控的动力飞行",
+    "dateSource": {
+      "label": "Wright Flyer",
+      "url": "https://airandspace.si.edu/explore/stories/researching-wright-way"
+    },
+    "objectName": "一根木制机翼肋条",
+    "headline": "先学会保持平衡。",
+    "body": [
+      "早期飞机的机翼不是一整块坚硬平面，而由轻木梁与一排弧形肋条撑出翼型，再覆上织物。每根肋条都很薄，却共同决定空气如何从翼面上下流过。",
+      "Wright Flyer 以云杉、白蜡木和棉布制成，并通过翼面扭转配合方向控制。真正关键的不只是离开地面，而是能在风里调整姿态，持续保持可控的平衡。"
+    ],
+    "knowledgeSource": {
+      "label": "Smithsonian｜1903 Wright Flyer",
+      "url": "https://www.si.edu/object/1903-wright-flyer%3Anasm_A19610048000"
+    },
+    "quote": "鹏之徙于南冥也，水击三千里，抟扶摇而上者九万里。",
+    "quoteSource": "《庄子·逍遥游》",
+    "viewHeadline": "先学会保持平衡。",
+    "view": "不要只看飞行的高度；看细木条怎样把柔软的布撑成能够承风的曲面。",
+    "question": "你想飞得更高以前，最需要调整哪一种平衡？",
+    "threads": [
+      "结构",
+      "平衡",
+      "飞行"
+    ],
+    "image": "assets/2026-12-17-wing-rib.jpg",
+    "alt": "早期航空工程图与材料静物，木肋、棉布、铅笔气流线"
   }
 ]
