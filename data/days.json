@@ -525,5 +525,36 @@
     ],
     "image": "assets/2026-12-17-wing-rib.jpg",
     "alt": "早期航空工程图与材料静物，木肋、棉布、铅笔气流线"
+  },
+  {
+    "date": "2026-12-18",
+    "title": "压力也会留下线条",
+    "dateNote": "1879 年 12 月 18 日 · Paul Klee 出生",
+    "dateSource": {
+      "label": "Paul Klee",
+      "url": "https://www.zpk.org/en/paul-klee-biography"
+    },
+    "objectName": "一张油彩转印纸",
+    "headline": "压力也会留下线条。",
+    "body": [
+      "Klee 曾把涂有黑色油彩的纸面朝下压在画纸上，再沿着上方草图描线。笔尖的压力把颜料转到下面，于是线条兼有绘画的自由和版画般略显粗涩的边缘。",
+      "手掌不经意压到纸面，也会留下斑点与脏痕。他没有把所有意外清除，而让这些痕迹进入画面。转印因此记录的不只是形状，也记录手在纸上走过的轻重。"
+    ],
+    "knowledgeSource": {
+      "label": "Zentrum Paul Klee｜Cosmos Klee",
+      "url": "https://archive.zpk.org/admin/data/hosts/zpk/files/page_editorial_link/file_en/185/zpk_af_kosmos_klee_e_web.pdf"
+    },
+    "quote": "纸上得来终觉浅，绝知此事要躬行。",
+    "quoteSource": "陆游《冬夜读书示子聿》",
+    "viewHeadline": "压力也会留下线条。",
+    "view": "看线条之外的浅痕；它们不是主角，却说明一只手曾怎样压过这张纸。",
+    "question": "哪一次无意留下的痕迹，后来成了作品的一部分？",
+    "threads": [
+      "压力",
+      "痕迹",
+      "偶然"
+    ],
+    "image": "assets/2026-12-18-oil-transfer.jpg",
+    "alt": "油彩转印与纸面实验语言，黑线、指压斑点和一小块暖黄"
   }
 ]
