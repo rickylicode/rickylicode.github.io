@@ -556,5 +556,36 @@
     ],
     "image": "assets/2026-12-18-oil-transfer.jpg",
     "alt": "油彩转印与纸面实验语言，黑线、指压斑点和一小块暖黄"
+  },
+  {
+    "date": "2026-12-19",
+    "title": "一本书如何被打开",
+    "dateNote": "1843 年 12 月 · Charles Dickens 的《A Christmas Carol》出版",
+    "dateSource": {
+      "label": "The Morgan Library & Museum",
+      "url": "https://www.themorgan.org/collection/charles-dickens-christmas-carol"
+    },
+    "objectName": "一册手工装订小书",
+    "headline": "一本书如何被打开。",
+    "body": [
+      "十九世纪的书先把印好的大纸折成书帖，再按顺序配页、缝合、裁边并装上封面。读者手里轻巧的一册，背后其实藏着许多重复而准确的折叠与穿线。",
+      "Dickens 的这部作品初版采用红色布面与烫金装饰，并配有彩色插图。今天不重现其封面，只借一本会被反复打开的小书，观看故事怎样从纸页进入共同记忆。"
+    ],
+    "knowledgeSource": {
+      "label": "The Morgan Library & Museum｜A Christmas Carol manuscript",
+      "url": "https://www.themorgan.org/collection/charles-dickens-christmas-carol"
+    },
+    "quote": "书卷多情似故人，晨昏忧乐每相亲。",
+    "quoteSource": "于谦《观书》",
+    "viewHeadline": "一本书如何被打开。",
+    "view": "看书脊露出的线结，再看纸页如何沿同一条折痕一次次打开。",
+    "question": "哪一本书，曾在不同年纪给过你不同的答案？",
+    "threads": [
+      "折叠",
+      "装订",
+      "重读"
+    ],
+    "image": "assets/2026-12-19-bound-book.jpg",
+    "alt": "维多利亚时期装帧工坊静物，红布、金线、未裁书帖和骨刀"
   }
 ]
