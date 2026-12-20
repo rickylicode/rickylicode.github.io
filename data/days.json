@@ -587,5 +587,36 @@
     ],
     "image": "assets/2026-12-19-bound-book.jpg",
     "alt": "维多利亚时期装帧工坊静物，红布、金线、未裁书帖和骨刀"
+  },
+  {
+    "date": "2026-12-20",
+    "title": "一夜长出的花纹",
+    "dateNote": "",
+    "dateSource": {
+      "label": "",
+      "url": ""
+    },
+    "objectName": "窗上的霜花",
+    "headline": "一夜长出的花纹。",
+    "body": [
+      "当玻璃表面低于冰点，空气中的水汽会直接凝华成冰晶。细小划痕、灰尘和温度差为晶体提供起点，枝杈便沿玻璃缓慢展开，看起来像蕨叶或羽毛。",
+      "霜花不是被谁画上去的图案。热量从窗内向外流失，湿度与玻璃各处的冷暖共同安排它的生长；天亮后温度升高，复杂结构又会在水痕中消失。"
+    ],
+    "knowledgeSource": {
+      "label": "Met Office｜Frost",
+      "url": "https://weather.metoffice.gov.uk/learn-about/weather/types-of-weather/frost-and-ice/frost"
+    },
+    "quote": "已讶衾枕冷，复见窗户明。",
+    "quoteSource": "白居易《夜雪》",
+    "viewHeadline": "一夜长出的花纹。",
+    "view": "从一条主枝追到最细的分叉，看寒冷怎样把看不见的水汽写成纹路。",
+    "question": "什么短暂的东西，值得你在消失前认真看一遍？",
+    "threads": [
+      "霜花",
+      "短暂",
+      "生长"
+    ],
+    "image": "assets/2026-12-20-frost-fern.jpg",
+    "alt": "冬季自然史绘图与微距摄影语言，深蓝窗外、银白霜枝和一角暖色室内光。"
   }
 ]
