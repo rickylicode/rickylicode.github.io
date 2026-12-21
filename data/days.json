@@ -618,5 +618,36 @@
     ],
     "image": "assets/2026-12-20-frost-fern.jpg",
     "alt": "冬季自然史绘图与微距摄影语言，深蓝窗外、银白霜枝和一角暖色室内光。"
+  },
+  {
+    "date": "2026-12-21",
+    "title": "最短的光，最长的影",
+    "dateNote": "2026 年 12 月 21 日 · 北半球冬至",
+    "dateSource": {
+      "label": "U.S. Naval Observatory · Earth’s Seasons",
+      "url": "https://aa.usno.navy.mil/data/Earth_Seasons"
+    },
+    "objectName": "一根测影圭表",
+    "headline": "最短的光，最长的影。",
+    "body": [
+      "圭表以竖直的表投下日影，再在水平的圭面上读取长度。正午太阳越低，影子越长；冬至附近，北半球正午日影达到一年中最长的一端。",
+      "它不追赶钟表上的每一分钟，而用影长辨认季节往复。看似静止的石尺，把太阳高度、地面方位和一年时间连接起来，让光本身成为刻度。"
+    ],
+    "knowledgeSource": {
+      "label": "Encyclopaedia Britannica｜Gnomon",
+      "url": "https://www.britannica.com/technology/gnomon-timekeeping-device"
+    },
+    "quote": "天时人事日相催，冬至阳生春又来。",
+    "quoteSource": "杜甫《小至》",
+    "viewHeadline": "最短的光，最长的影。",
+    "view": "先看那道最长的影，再看影子尽头已经悄悄开始的回程。",
+    "question": "当一件事走到最深处，你能否看见它转向的可能？",
+    "threads": [
+      "光影",
+      "刻度",
+      "转向"
+    ],
+    "image": "assets/2026-12-21-gnomon.jpg",
+    "alt": "中国古代天文仪器线描与冬日长影，石圭、直表、低角度金光"
   }
 ]
