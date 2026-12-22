@@ -649,5 +649,36 @@
     ],
     "image": "assets/2026-12-21-gnomon.jpg",
     "alt": "中国古代天文仪器线描与冬日长影，石圭、直表、低角度金光"
+  },
+  {
+    "date": "2026-12-22",
+    "title": "亮灯以前，舞台仍在呼吸",
+    "dateNote": "1858 年 12 月 22 日 · 作曲家 Giacomo Puccini 出生",
+    "dateSource": {
+      "label": "Giacomo Puccini",
+      "url": "https://www.puccinimuseum.org/en/giacomo-puccini/"
+    },
+    "objectName": "一盏舞台提示灯",
+    "headline": "亮灯以前，舞台仍在呼吸。",
+    "body": [
+      "后台的提示灯不负责照亮演员，它只用颜色或明灭传递“准备”“开始”和“结束”。观众看不见这盏小灯，舞台上的灯光、布景与音乐却要依它准确相遇。",
+      "歌剧把乐队、歌者、机械和光线放进同一时间。提示系统越安静，复杂协作越能显得自然；一场流动的演出，常由许多隐藏在暗处的确认支撑。"
+    ],
+    "knowledgeSource": {
+      "label": "Victoria and Albert Museum｜How theatre works",
+      "url": "https://www.vam.ac.uk/articles/how-theatre-works"
+    },
+    "quote": "All the world's a stage.",
+    "quoteSource": "William Shakespeare《As You Like It》，本站直译 · （全世界是一座舞台。）",
+    "viewHeadline": "亮灯以前，舞台仍在呼吸。",
+    "view": "看暗处那一点微光，也想象它亮起后，有多少人会在不同位置同时行动。",
+    "question": "谁在你看不见的地方，为一件美好的事悄悄对准时间？",
+    "threads": [
+      "暗处",
+      "协作",
+      "开始"
+    ],
+    "image": "assets/2026-12-22-cue-light.jpg",
+    "alt": "十九世纪歌剧院后台剖面与低照度摄影，一盏小提示灯、绳索和帷幕边缘"
   }
 ]
