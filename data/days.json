@@ -680,5 +680,36 @@
     ],
     "image": "assets/2026-12-22-cue-light.jpg",
     "alt": "十九世纪歌剧院后台剖面与低照度摄影，一盏小提示灯、绳索和帷幕边缘"
+  },
+  {
+    "date": "2026-12-23",
+    "title": "修补也可以成为花纹",
+    "dateNote": "",
+    "dateSource": {
+      "label": "",
+      "url": ""
+    },
+    "objectName": "一块刺子绣补布",
+    "headline": "修补也可以成为花纹。",
+    "body": [
+      "刺子绣原本以连续平针加固布料，把磨薄处与新布层层缝在一起。白线穿过靛蓝棉布，既延长衣物寿命，也逐渐形成整齐的波纹、格线与相扣圆环。",
+      "针脚不隐藏破损存在，而把修补变成表面节奏。每一次穿入与穿出都很小，重复以后却能让松散的纤维重新共同受力，使旧布获得新的结构。"
+    ],
+    "knowledgeSource": {
+      "label": "The Metropolitan Museum of Art｜Sashiko Jacket",
+      "url": "https://www.metmuseum.org/art/collection/search/50805"
+    },
+    "quote": "合抱之木，生于毫末；九层之台，起于累土。",
+    "quoteSource": "《道德经》第六十四章",
+    "viewHeadline": "修补也可以成为花纹。",
+    "view": "沿一根白线看它怎样穿过旧布与补片，花纹正从连接之中出现。",
+    "question": "你愿意把哪一道修补，坦然留在表面？",
+    "threads": [
+      "修补",
+      "针脚",
+      "连接"
+    ],
+    "image": "assets/2026-12-23-sashiko.jpg",
+    "alt": "日本民间纺织品的靛蓝与白棉线质感，局部放大针脚、补片和手的边缘。"
   }
 ]
