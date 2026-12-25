@@ -742,5 +742,36 @@
     ],
     "image": "assets/2026-12-24-cookie-cutter.jpg",
     "alt": "欧洲冬季厨房版画与烘焙静物，锡模、面粉、橙皮和暖炉光"
+  },
+  {
+    "date": "2026-12-25",
+    "title": "六个方向的生长",
+    "dateNote": "",
+    "dateSource": {
+      "label": "",
+      "url": ""
+    },
+    "objectName": "一枚雪晶",
+    "headline": "六个方向的生长。",
+    "body": [
+      "雪晶从云中微小颗粒上的冰开始生长。水分子在固态冰里形成六角结构，所以常见雪晶具有六重对称；温度和湿度又会改变枝杈的宽窄与复杂程度。",
+      "六条主臂经历近似的大气条件，因而彼此呼应；一片雪晶在下落途中经过的细微变化，却几乎不可能被另一片完全复制。规则和独特并不冲突。"
+    ],
+    "knowledgeSource": {
+      "label": "NOAA｜How Do Snowflakes Form?",
+      "url": "https://www.nesdis.noaa.gov/about/k-12-education/ice-snow/how-do-snowflakes-form"
+    },
+    "quote": "六出飞花入户时，坐看青竹变琼枝。",
+    "quoteSource": "高骈《对雪》",
+    "viewHeadline": "六个方向的生长。",
+    "view": "从中心向外看六条路径如何相似，又在最末端各自分出细节。",
+    "question": "你身上哪一种独特，恰好从共同的规则里长出来？",
+    "threads": [
+      "对称",
+      "差异",
+      "生长"
+    ],
+    "image": "assets/2026-12-25-snow-crystal.jpg",
+    "alt": "显微雪晶摄影与自然史图谱，单枚晶体悬在深灰蓝背景上，留出大量空白。"
   }
 ]
