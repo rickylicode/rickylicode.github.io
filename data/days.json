@@ -773,5 +773,36 @@
     ],
     "image": "assets/2026-12-25-snow-crystal.jpg",
     "alt": "显微雪晶摄影与自然史图谱，单枚晶体悬在深灰蓝背景上，留出大量空白。"
+  },
+  {
+    "date": "2026-12-26",
+    "title": "让机器记住次序",
+    "dateNote": "1791 年 12 月 26 日 · Charles Babbage 出生",
+    "dateSource": {
+      "label": "Charles Babbage",
+      "url": "https://www.sciencemuseum.org.uk/objects-and-stories/charles-babbage-brain"
+    },
+    "objectName": "一只十位数轮",
+    "headline": "让机器记住次序。",
+    "body": [
+      "差分机把十进制数字刻在一排齿轮上，每个轮子从零转到九，再把进位传给下一位。抽象的计算因此变成可见的转动、停顿与啮合，也留下可以检查的机械位置。",
+      "Babbage 还设想机器自动把结果压印到软质模版中，减少人工抄录带来的错误。机械并不理解数字，却能凭精确的次序，替人守住漫长计算中的一致性。"
+    ],
+    "knowledgeSource": {
+      "label": "Science Museum｜Difference Engine No. 2",
+      "url": "https://www.sciencemuseum.org.uk/objects-and-stories/babbages-difference-engine-no-2"
+    },
+    "quote": "差之毫厘，谬以千里。",
+    "quoteSource": "《礼记·经解》",
+    "viewHeadline": "让机器记住次序。",
+    "view": "盯住一个数字轮完成进位的瞬间，看微小转动怎样改变整列结果。",
+    "question": "哪件事最值得你用一个可靠流程，代替反复记在心里？",
+    "threads": [
+      "次序",
+      "精确",
+      "计算"
+    ],
+    "image": "assets/2026-12-26-number-wheel.jpg",
+    "alt": "维多利亚机械制图与黄铜静物，数字轮、齿轮齿和纸上演算格"
   }
 ]

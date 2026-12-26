@@ -548,5 +548,27 @@
       "grow"
     ],
     "alt": "Microscopic snow crystal photography and natural history map, with a single crystal suspended on a dark gray-blue background, leaving plenty of white space."
+  },
+  {
+    "date": "2026-12-26",
+    "title": "Let the machine remember the order",
+    "dateNote": "December 26, 1791 · Charles Babbage was was born",
+    "objectName": "A tens digit wheel",
+    "headline": "Let the machine remember the order.",
+    "body": [
+      "The Difference Engine inscribed decimal digits on a row of gears, each wheel turning from zero to nine and then passing the carry to the next bit. Abstract calculations thus become visible rotations, pauses and engagements, leaving mechanical positions that can be inspected.",
+      "Babbage also envisions machines automatically stamping results into soft templates, reducing errors caused by manual transcription. Machines do not understand numbers, but they can rely on precise order to maintain consistency in long calculations."
+    ],
+    "quote": "An error of a hair's breadth leads a thousand miles astray.",
+    "quoteSource": "Book of Rites · One Page translation",
+    "viewHeadline": "Let the machine remember the order.",
+    "view": "Watch the moment when a number wheel completes a carry and see how the small rotation changes the entire column of results.",
+    "question": "What is the most valuable thing for you to use a reliable process instead of remembering again and again?",
+    "threads": [
+      "order",
+      "precise",
+      "Calculate"
+    ],
+    "alt": "Victorian mechanical drawing still life with brass, number wheel, gear teeth and arithmetic grid on paper"
   }
 ]
