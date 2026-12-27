@@ -804,5 +804,36 @@
     ],
     "image": "assets/2026-12-26-number-wheel.jpg",
     "alt": "维多利亚机械制图与黄铜静物，数字轮、齿轮齿和纸上演算格"
+  },
+  {
+    "date": "2026-12-27",
+    "title": "轨道不是完美的圆",
+    "dateNote": "1571 年 12 月 27 日 · Johannes Kepler 出生",
+    "dateSource": {
+      "label": "Johannes Kepler",
+      "url": "https://www.keplergesellschaft.de/en/kepler-museum/johannes-kepler/"
+    },
+    "objectName": "一副椭圆画规",
+    "headline": "轨道不是完美的圆。",
+    "body": [
+      "椭圆有两个焦点。用细绳套住两枚固定针，再让笔尖始终绷紧绳线移动，画出的不是偏斜的圆，而是一条到两焦点距离之和不变的闭合曲线。",
+      "Kepler 发现行星轨道是椭圆，太阳位于其中一个焦点。这个并不完美对称的形状，反而更准确地描述天空；真正的秩序未必符合最初想象。"
+    ],
+    "knowledgeSource": {
+      "label": "NASA｜Kepler and His Laws",
+      "url": "https://science.nasa.gov/solar-system/resources/kepler-and-his-laws/"
+    },
+    "quote": "日月之行，若出其中；星汉灿烂，若出其里。",
+    "quoteSource": "曹操《观沧海》",
+    "viewHeadline": "轨道不是完美的圆。",
+    "view": "看两个焦点之间的空处；整条轨道正由这段看不见的关系共同决定。",
+    "question": "什么不够“完美”的形状，反而更接近你的真实生活？",
+    "threads": [
+      "焦点",
+      "轨道",
+      "真实"
+    ],
+    "image": "assets/2026-12-27-ellipse.jpg",
+    "alt": "十七世纪天文图谱与几何演示，双焦点、绷紧细绳和金色椭圆轨迹"
   }
 ]

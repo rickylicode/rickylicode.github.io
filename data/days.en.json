@@ -570,5 +570,27 @@
       "Calculate"
     ],
     "alt": "Victorian mechanical drawing still life with brass, number wheel, gear teeth and arithmetic grid on paper"
+  },
+  {
+    "date": "2026-12-27",
+    "title": "The orbit is not a perfect circle",
+    "dateNote": "December 27, 1571 · Johannes Kepler was was born",
+    "objectName": "An elliptical drawing ruler",
+    "headline": "Orbits are not perfect circles.",
+    "body": [
+      "An ellipse has two foci. Use a string to cover the two fixed pins, and then keep the pen tip taut and move the string. What you draw is not a skewed circle, but a closed curve that does not change the sum of the distances to the two focal points.",
+      "Kepler discovered that planetary orbits are elliptical, with the Sun at one focus. This shape, which is not perfectly symmetrical, more accurately describes the sky; the true order may not match the original imagination."
+    ],
+    "quote": "The sun and moon journey as if from within it; the brilliant stars, as if from its depths.",
+    "quoteSource": "Cao Cao, “Viewing the Sea” · One Page translation",
+    "viewHeadline": "Orbits are not perfect circles.",
+    "view": "Look at the space between the two focal points; the entire trajectory is determined by this invisible relationship.",
+    "question": "What shape is less than “perfect” but closer to your real life?",
+    "threads": [
+      "focus",
+      "Orbit",
+      "true"
+    ],
+    "alt": "Seventeenth-century astronomical atlas and geometric demonstration, bifocal, taut string and golden elliptical path"
   }
 ]
