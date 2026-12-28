@@ -592,5 +592,27 @@
       "true"
     ],
     "alt": "Seventeenth-century astronomical atlas and geometric demonstration, bifocal, taut string and golden elliptical path"
+  },
+  {
+    "date": "2026-12-28",
+    "title": "The still picture starts to move",
+    "dateNote": "December 28, 1895 · First commercial public screening of the Cinématographe Lumière",
+    "objectName": "A piece of film with perforations",
+    "headline": "The still image began to move.",
+    "body": [
+      "Film breaks up continuous action into many slightly different still frames. The perforations on the edge allow the machine to pull accurately. Each time it stops one frame to receive light, and then quickly changes to the next frame, sending the same beam of light into the front and back moments one after another.",
+      "The projector uses intermittent motion to pause each frame briefly; human vision connects the rapidly appearing differences into action. The flow of the film is originally based on very short pauses, and time is cut off before running again."
+    ],
+    "quote": "The passing is like this, never ceasing day or night.",
+    "quoteSource": "Analects, 9.17 · One Page translation",
+    "viewHeadline": "The still image began to move.",
+    "view": "First look at the position of the same hand frame by frame, then step back and let these pauses become actions again.",
+    "question": "If this year were broken down into many frames, which second would you most want to rewatch?",
+    "threads": [
+      "frame",
+      "pause",
+      "flow"
+    ],
+    "alt": "Early film equipment copperplate and film contact prints, perforations, hand-crank mechanisms and projection beams"
   }
 ]

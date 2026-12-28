@@ -835,5 +835,36 @@
     ],
     "image": "assets/2026-12-27-ellipse.jpg",
     "alt": "十七世纪天文图谱与几何演示，双焦点、绷紧细绳和金色椭圆轨迹"
+  },
+  {
+    "date": "2026-12-28",
+    "title": "静止的画面开始走动",
+    "dateNote": "1895 年 12 月 28 日 · Cinématographe Lumière 举行首次商业公开放映",
+    "dateSource": {
+      "label": "Cinématographe Lumière",
+      "url": "https://www.institut-lumiere.org/le-cinematographe-lumiere"
+    },
+    "objectName": "一段带齿孔的胶片",
+    "headline": "静止的画面开始走动。",
+    "body": [
+      "胶片把连续动作拆成许多略有差异的静止画格。边缘齿孔让机械准确牵引，每次停住一格接受光照，再迅速换到下一格，把前后瞬间依次送进同一束光。",
+      "放映机以间歇运动让每格短暂停留；人的视觉把快速出现的差异连成动作。电影的流动感，原来建立在一次次极短的停顿上，时间被切开以后才重新奔跑。"
+    ],
+    "knowledgeSource": {
+      "label": "Institut Lumière｜Musée Lumière",
+      "url": "https://www.institut-lumiere.org/musee-lumiere-fr"
+    },
+    "quote": "逝者如斯夫，不舍昼夜。",
+    "quoteSource": "《论语·子罕》",
+    "viewHeadline": "静止的画面开始走动。",
+    "view": "先逐格看同一只手的位置，再退远，让这些停顿重新成为动作。",
+    "question": "如果把今年拆成许多画格，你最想重看哪一秒？",
+    "threads": [
+      "画格",
+      "停顿",
+      "流动"
+    ],
+    "image": "assets/2026-12-28-filmstrip.jpg",
+    "alt": "早期电影器械铜版图与胶片接触印样，齿孔、手摇机构和投影光束"
   }
 ]
