@@ -614,5 +614,27 @@
       "flow"
     ],
     "alt": "Early film equipment copperplate and film contact prints, perforations, hand-crank mechanisms and projection beams"
+  },
+  {
+    "date": "2026-12-29",
+    "title": "Blue emerges from stain-rejection areas",
+    "dateNote": "",
+    "objectName": "A piece of indigo resist cloth",
+    "headline": "Blue emerges from stain rejection.",
+    "body": [
+      "In resist dyeing, you first cover part of the fibers with paste, seam ties or wax, and then let the cloth enter the dye solution. The blocked areas reject color and become light-colored patterns after cleaning; blue and white are not drawn separately, but are formed by dyeing and non-dying together.",
+      "Repeated dip-dying will deepen the indigo layer by layer, and the edges of the mask will retain the subtle halo lines penetrated by hand. The brightest part of the pattern comes from the material once saying \"no\", and the blank space also participated in the production."
+    ],
+    "quote": "Dyed in blue, it becomes blue; dyed in yellow, it becomes yellow.",
+    "quoteSource": "Mozi, “On Dyeing” · One Page translation",
+    "viewHeadline": "Blue emerges from stain rejection.",
+    "view": "Looking along the white lines at the boundary where the dye stops, the pattern appears exactly where the color has not entered.",
+    "question": "Which rejection saved you the really important part?",
+    "threads": [
+      "Anti-stain",
+      "border",
+      "Reserve"
+    ],
+    "alt": "Material study of West African and Asian resist dyeing processes, folded indigo cloth, paste cracks and dye vat edges"
   }
 ]

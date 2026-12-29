@@ -866,5 +866,36 @@
     ],
     "image": "assets/2026-12-28-filmstrip.jpg",
     "alt": "早期电影器械铜版图与胶片接触印样，齿孔、手摇机构和投影光束"
+  },
+  {
+    "date": "2026-12-29",
+    "title": "蓝色从拒绝染色处出现",
+    "dateNote": "",
+    "dateSource": {
+      "label": "",
+      "url": ""
+    },
+    "objectName": "一块靛蓝防染布",
+    "headline": "蓝色从拒绝染色处出现。",
+    "body": [
+      "防染先用糊料、缝扎或蜡遮住部分纤维，再让布进入染液。被遮挡处拒绝颜色，清洗以后成为浅色图案；蓝与白不是分别画出，而由染与不染共同形成。",
+      "反复浸染会使靛蓝逐层加深，遮挡边缘则保留手工渗入的细微晕线。图案最亮的地方，来自材料曾经说过的一次“不”，空白也参与了制作。"
+    ],
+    "knowledgeSource": {
+      "label": "Victoria and Albert Museum｜Indigo dyeing",
+      "url": "https://www.vam.ac.uk/articles/indigo-dyeing"
+    },
+    "quote": "染于苍则苍，染于黄则黄。",
+    "quoteSource": "《墨子·所染》",
+    "viewHeadline": "蓝色从拒绝染色处出现。",
+    "view": "沿白纹看染液停下的边界，图案正是在颜色没有进入的地方显现。",
+    "question": "哪一次拒绝，替你保留了真正重要的部分？",
+    "threads": [
+      "防染",
+      "边界",
+      "保留"
+    ],
+    "image": "assets/2026-12-29-indigo-resist.jpg",
+    "alt": "西非与亚洲防染工艺的材料研究图，折叠靛蓝布、糊料裂纹和染缸边缘"
   }
 ]
