@@ -928,5 +928,36 @@
     ],
     "image": "assets/2026-12-30-folding-rule.jpg",
     "alt": "十九世纪木工手册插图，一把展开一半的木尺、铅笔线和刨花"
+  },
+  {
+    "date": "2026-12-31",
+    "title": "剪掉多余，留下形状",
+    "dateNote": "1869 年 12 月 31 日 · Henri Matisse 出生",
+    "dateSource": {
+      "label": "Henri Matisse",
+      "url": "https://www.moma.org/artists/3832"
+    },
+    "objectName": "一把剪纸剪刀",
+    "headline": "剪掉多余，留下形状。",
+    "body": [
+      "剪刀让形状不必从轮廓线内部慢慢填满，而能直接从纸上分离。刀刃合拢的一瞬，保留与舍弃同时发生，边缘也因此成为最明确的决定。",
+      "Matisse 晚年把涂过水粉的纸剪成形，再在墙面反复移动和钉合。今天只借这种“以剪刀作画”的方法，思考年末整理不是清空，而是让真正想留下的部分更清楚。"
+    ],
+    "knowledgeSource": {
+      "label": "MoMA｜Henri Matisse: The Cut-Outs",
+      "url": "https://www.moma.org/calendar/exhibitions/1429"
+    },
+    "quote": "删繁就简三秋树，领异标新二月花。",
+    "quoteSource": "郑燮题书斋联",
+    "viewHeadline": "剪掉多余，留下形状。",
+    "view": "看剪下的形状，也看它旁边留下的负形；一次选择同时创造了两幅轮廓。",
+    "question": "今年结束以前，你最想剪掉哪一件多余的事？",
+    "threads": [
+      "剪裁",
+      "取舍",
+      "留白"
+    ],
+    "image": "assets/2026-12-31-paper-scissors.jpg",
+    "alt": "原创水粉色纸拼贴、剪刀和大块负空间"
   }
 ]
