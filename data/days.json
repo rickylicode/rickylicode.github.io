@@ -959,5 +959,36 @@
     ],
     "image": "assets/2026-12-31-paper-scissors.jpg",
     "alt": "原创水粉色纸拼贴、剪刀和大块负空间"
+  },
+  {
+    "date": "2027-01-01",
+    "title": "出发以前，先向远方看",
+    "dateNote": "1879 年 1 月 1 日 · 英国小说家 E. M. Forster 出生",
+    "dateSource": {
+      "label": "E. M. Forster",
+      "url": "https://www.penguinrandomhouse.com/authors/9039/em-forster/"
+    },
+    "objectName": "一扇打开的窗",
+    "headline": "出发以前，先向远方看。",
+    "body": [
+      "窗负责引入光线、空气与视野，窗框又把连续风景切成有限画面。站在室内的人因此同时感到庇护与远方：身体尚未出门，目光已经越过门槛。",
+      "Forster 的《看得见风景的房间》从客房景观的有无展开。今天不复刻小说场景，只借“看见”这个动作，让新年的出发先发生在目光里，再落到脚下。"
+    ],
+    "knowledgeSource": {
+      "label": "Project Gutenberg｜A Room with a View",
+      "url": "https://www.gutenberg.org/ebooks/2641"
+    },
+    "quote": "欲穷千里目，更上一层楼。",
+    "quoteSource": "王之涣《登鹳雀楼》",
+    "viewHeadline": "出发以前，先向远方看。",
+    "view": "看窗框如何分开室内与远方，也看光怎样越过边界落进房间。",
+    "question": "新的一年，你想从哪一道门槛出发？",
+    "threads": [
+      "门槛",
+      "远方",
+      "出发"
+    ],
+    "image": "assets/2027-01-01-open-window.jpg",
+    "alt": "二十世纪早期英国书刊拼贴，打开的窗、室内小人物与远处道路"
   }
 ]
